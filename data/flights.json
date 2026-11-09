@@ -14239,7 +14239,7 @@
     "terminal_arr": "2",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:31:45+00:00",
+      "fetched_at": "2026-11-09T08:02:11+00:00",
       "match": "AA 1244",
       "requested": "AA1244"
     }
@@ -14289,7 +14289,7 @@
     "terminal_dep": "2",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:31:47+00:00",
+      "fetched_at": "2026-11-09T08:02:13+00:00",
       "match": "AA 336",
       "requested": "AA336"
     }
@@ -14325,7 +14325,7 @@
     "aircraft_msn": "10711",
     "aircraft_owner": "BANK OF UTAH TRUSTEE",
     "aircraft_model": "Airbus A321 NEO",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/54110203648_c57c008210_z.jpg",
+    "aircraft_image": "https://farm8.staticflickr.com/7848/47030285312_786e58d560_z.jpg",
     "callsign": "AAL1241",
     "operating_airline": "American Airlines",
     "operating_airline_iata": "AA",
@@ -14338,7 +14338,7 @@
     "arr_delay_min": -38.0,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:31:49+00:00",
+      "fetched_at": "2026-11-09T08:02:15+00:00",
       "match": "AA 1241",
       "requested": "AA1241"
     }
@@ -14387,7 +14387,7 @@
     "arr_delay_min": -36.0,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:31:50+00:00",
+      "fetched_at": "2026-11-09T08:02:17+00:00",
       "match": "AA 757",
       "requested": "AA757"
     }
@@ -14423,7 +14423,7 @@
     "aircraft_msn": "12262",
     "aircraft_owner": "AMERICAN AIRLINES INC",
     "aircraft_model": "Airbus A321 NEO",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/54110203648_c57c008210_z.jpg",
+    "aircraft_image": "https://farm8.staticflickr.com/7848/47030285312_786e58d560_z.jpg",
     "callsign": "AAL1496",
     "operating_airline": "American Airlines",
     "operating_airline_iata": "AA",
@@ -14437,7 +14437,7 @@
     "terminal_arr": "4",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:31:53+00:00",
+      "fetched_at": "2026-11-09T08:02:18+00:00",
       "match": "AA 1496",
       "requested": "AA1496"
     }
@@ -14473,7 +14473,7 @@
     "aircraft_msn": "10811",
     "aircraft_owner": "AMERICAN AIRLINES INC",
     "aircraft_model": "Airbus A321 NEO",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/54110203648_c57c008210_z.jpg",
+    "aircraft_image": "https://farm8.staticflickr.com/7848/47030285312_786e58d560_z.jpg",
     "callsign": "AAL2849",
     "operating_airline": "American Airlines",
     "operating_airline_iata": "AA",
@@ -14487,7 +14487,7 @@
     "terminal_dep": "4",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:31:55+00:00",
+      "fetched_at": "2026-11-09T08:02:20+00:00",
       "match": "AA 2849",
       "requested": "AA2849"
     }
@@ -14525,7 +14525,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:31:56+00:00",
+      "fetched_at": "2026-11-09T08:02:22+00:00",
       "match": "AA 3839",
       "requested": "AA3839"
     }
@@ -14563,7 +14563,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:31:58+00:00",
+      "fetched_at": "2026-11-09T08:02:23+00:00",
       "match": "AA 3839",
       "requested": "AA3839"
     }
@@ -14601,7 +14601,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:31:59+00:00",
+      "fetched_at": "2026-11-09T08:02:25+00:00",
       "match": "AA 3675",
       "requested": "AA3675"
     }
@@ -14650,7 +14650,7 @@
     "terminal_arr": "B",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:01+00:00",
+      "fetched_at": "2026-11-09T08:02:27+00:00",
       "match": "AA 2850",
       "requested": "AA2850"
     }
@@ -14700,7 +14700,7 @@
     "terminal_arr": "B",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:03+00:00",
+      "fetched_at": "2026-11-09T08:02:28+00:00",
       "match": "AA 1148",
       "requested": "AA1148"
     }
@@ -14749,7 +14749,7 @@
     "terminal_arr": "2",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:05+00:00",
+      "fetched_at": "2026-11-09T08:02:30+00:00",
       "match": "AA 2029",
       "requested": "AA2029"
     }
@@ -14796,7 +14796,7 @@
     "dep_delay_min": 0.0,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:07+00:00",
+      "fetched_at": "2026-11-09T08:02:32+00:00",
       "match": "AA 2414",
       "requested": "AA2414"
     }
@@ -14834,7 +14834,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:08+00:00",
+      "fetched_at": "2026-11-09T08:02:33+00:00",
       "match": "AA 3535",
       "requested": "AA3535"
     }
@@ -14872,7 +14872,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:10+00:00",
+      "fetched_at": "2026-11-09T08:02:35+00:00",
       "match": "AA 3535",
       "requested": "AA3535"
     }
@@ -14902,7 +14902,7 @@
     "tail_number": "OH-LWL",
     "aircraft_model": "Airbus A350",
     "aircraft_mode_s": "461F53",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/48742721868_9b09a33ebf_z.jpg",
+    "aircraft_image": "https://farm66.staticflickr.com/65535/48470327087_e64fa4d5c7_z.jpg",
     "callsign": "FIN20",
     "operating_airline": "Finnair",
     "operating_airline_iata": "AY",
@@ -14917,7 +14917,7 @@
     "gate_arr": "44",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:12+00:00",
+      "fetched_at": "2026-11-09T08:02:37+00:00",
       "match": "AY 20",
       "requested": "AA9018"
     }
@@ -14947,7 +14947,7 @@
     "tail_number": "OY-JZT",
     "aircraft_model": "Boeing 737-800",
     "aircraft_mode_s": "45AB54",
-    "aircraft_image": "https://farm1.staticflickr.com/360/32311865806_d45156e5d5_z.jpg",
+    "aircraft_image": "https://farm66.staticflickr.com/65535/53932968987_bb4677484d_z.jpg",
     "callsign": "FIN7LT",
     "operating_airline": "Finnair",
     "operating_airline_iata": "AY",
@@ -14964,7 +14964,7 @@
     "gate_arr": "A27A",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:13+00:00",
+      "fetched_at": "2026-11-09T08:02:40+00:00",
       "match": "AY 955",
       "requested": "AY955"
     }
@@ -15010,7 +15010,7 @@
     "terminal_arr": "5",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:15+00:00",
+      "fetched_at": "2026-11-09T08:02:41+00:00",
       "match": "BA 819",
       "requested": "AA6762"
     }
@@ -15054,7 +15054,7 @@
     "terminal_dep": "3",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:17+00:00",
+      "fetched_at": "2026-11-09T08:02:43+00:00",
       "match": "AA 731",
       "requested": "AA731"
     }
@@ -15097,7 +15097,7 @@
     "arr_delay_min": 56.0,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:19+00:00",
+      "fetched_at": "2026-11-09T08:02:45+00:00",
       "match": "AA 5343",
       "requested": "AA5343"
     }
@@ -15140,7 +15140,7 @@
     "arr_delay_min": 77.0,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:21+00:00",
+      "fetched_at": "2026-11-09T08:02:46+00:00",
       "match": "AA 753",
       "requested": "AA753"
     }
@@ -15178,7 +15178,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:23+00:00",
+      "fetched_at": "2026-11-09T08:02:48+00:00",
       "match": "AA 3380",
       "requested": "AA3380"
     }
@@ -15216,7 +15216,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:25+00:00",
+      "fetched_at": "2026-11-09T08:02:50+00:00",
       "match": "AA 3469",
       "requested": "AA3469"
     }
@@ -15254,7 +15254,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:26+00:00",
+      "fetched_at": "2026-11-09T08:02:51+00:00",
       "match": "AA 3567",
       "requested": "AA3567"
     }
@@ -15292,7 +15292,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:28+00:00",
+      "fetched_at": "2026-11-09T08:02:53+00:00",
       "match": "AA 3469",
       "requested": "AA3469"
     }
@@ -15330,7 +15330,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:29+00:00",
+      "fetched_at": "2026-11-09T08:02:54+00:00",
       "match": "AA 3469",
       "requested": "AA3469"
     }
@@ -15368,7 +15368,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:30+00:00",
+      "fetched_at": "2026-11-09T08:02:55+00:00",
       "match": "AA 3469",
       "requested": "AA3469"
     }
@@ -15406,7 +15406,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:32+00:00",
+      "fetched_at": "2026-11-09T08:02:57+00:00",
       "match": "AA 3371",
       "requested": "AA3371"
     }
@@ -15444,7 +15444,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:34+00:00",
+      "fetched_at": "2026-11-09T08:02:59+00:00",
       "match": "AA 3433",
       "requested": "AA3433"
     }
@@ -15488,7 +15488,7 @@
     "terminal_dep": "2",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:35+00:00",
+      "fetched_at": "2026-11-09T08:03:01+00:00",
       "match": "AA 1581",
       "requested": "AA1581"
     }
@@ -15531,7 +15531,7 @@
     "arr_delay_min": -7.0,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:38+00:00",
+      "fetched_at": "2026-11-09T08:03:02+00:00",
       "match": "AA 5579",
       "requested": "AA5579"
     }
@@ -15575,7 +15575,7 @@
     "terminal_dep": "1",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:42+00:00",
+      "fetched_at": "2026-11-09T08:03:04+00:00",
       "match": "DL 3935",
       "requested": "DL3935"
     }
@@ -15620,7 +15620,7 @@
     "terminal_arr": "2",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:44+00:00",
+      "fetched_at": "2026-11-09T08:03:06+00:00",
       "match": "DL 2961",
       "requested": "DL2961"
     }
@@ -15658,7 +15658,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:45+00:00",
+      "fetched_at": "2026-11-09T08:03:07+00:00",
       "match": "AA 3433",
       "requested": "AA3433"
     }
@@ -15702,7 +15702,7 @@
     "terminal_arr": "2",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:47+00:00",
+      "fetched_at": "2026-11-09T08:03:09+00:00",
       "match": "AA 1618",
       "requested": "AA1618"
     }
@@ -15741,7 +15741,7 @@
     "terminal_dep": "2",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:49+00:00",
+      "fetched_at": "2026-11-09T08:03:11+00:00",
       "match": "AA 1158",
       "requested": "AA1158"
     }
@@ -15784,7 +15784,7 @@
     "arr_delay_min": -10.0,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:51+00:00",
+      "fetched_at": "2026-11-09T08:03:13+00:00",
       "match": "AA 3343",
       "requested": "AA3343"
     }
@@ -15827,7 +15827,7 @@
     "arr_delay_min": -18.0,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:52+00:00",
+      "fetched_at": "2026-11-09T08:03:15+00:00",
       "match": "AA 3839",
       "requested": "AA3839"
     }
@@ -15857,7 +15857,7 @@
     "tail_number": "N8575Z",
     "aircraft_model": "Boeing 737-800",
     "aircraft_mode_s": "ABC478",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/51693411514_27dc6dbaf0_z.jpg",
+    "aircraft_image": "https://farm66.staticflickr.com/65535/51996206139_4e5f179986_z.jpg",
     "callsign": "SWA3975",
     "operating_airline": "Southwest Airlines",
     "operating_airline_iata": "WN",
@@ -15871,7 +15871,7 @@
     "terminal_dep": "1",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:54+00:00",
+      "fetched_at": "2026-11-09T08:03:16+00:00",
       "match": "WN 3975",
       "requested": "WN3975"
     }
@@ -15901,7 +15901,7 @@
     "tail_number": "N8846Q",
     "aircraft_model": "Boeing 737 MAX 8",
     "aircraft_mode_s": "AC2FEA",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/53214499853_e68f8ea0cc_z.jpg",
+    "aircraft_image": "https://farm66.staticflickr.com/65535/51765629989_b84a0841f2_z.jpg",
     "callsign": "SWA2617",
     "operating_airline": "Southwest Airlines",
     "operating_airline_iata": "WN",
@@ -15915,7 +15915,7 @@
     "terminal_arr": "1",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:57+00:00",
+      "fetched_at": "2026-11-09T08:03:18+00:00",
       "match": "WN 2617",
       "requested": "WN2617"
     }
@@ -15958,7 +15958,7 @@
     "arr_delay_min": -21.0,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:32:58+00:00",
+      "fetched_at": "2026-11-09T08:03:20+00:00",
       "match": "AA 3360",
       "requested": "AA3360"
     }
@@ -16001,7 +16001,7 @@
     "arr_delay_min": 98.0,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:33:00+00:00",
+      "fetched_at": "2026-11-09T08:03:21+00:00",
       "match": "AA 3652",
       "requested": "AA3652"
     }
@@ -16044,7 +16044,7 @@
     "arr_delay_min": -21.0,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:33:02+00:00",
+      "fetched_at": "2026-11-09T08:03:23+00:00",
       "match": "AA 3343",
       "requested": "AA3343"
     }
@@ -16087,7 +16087,7 @@
     "arr_delay_min": -14.0,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:33:03+00:00",
+      "fetched_at": "2026-11-09T08:03:25+00:00",
       "match": "AA 3652",
       "requested": "AA3652"
     }
@@ -16131,7 +16131,7 @@
     "terminal_arr": "2",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:33:05+00:00",
+      "fetched_at": "2026-11-09T08:03:26+00:00",
       "match": "AA 1434",
       "requested": "AA1434"
     }
@@ -16175,9 +16175,90 @@
     "terminal_dep": "2",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-04T16:33:08+00:00",
+      "fetched_at": "2026-11-09T08:03:28+00:00",
       "match": "AA 1623",
       "requested": "AA1623"
+    }
+  },
+  {
+    "trip_id": "387804400",
+    "trip_name": null,
+    "trip_location": null,
+    "trip_start": null,
+    "trip_end": null,
+    "air_id": "1413744288",
+    "from": "DFW",
+    "from_city": "Dallas",
+    "to": "BIS",
+    "to_city": "Bismarck",
+    "depart": "2026-11-08T18:59:00-06:00",
+    "arrive": "2026-11-08T21:46:00-06:00",
+    "airline": "American Airlines",
+    "airline_code": "AA",
+    "flight_number": "3592",
+    "aircraft": "E75",
+    "seat": "10A",
+    "service_class": "Economy (S)",
+    "miles": 977.0,
+    "duration": "2h, 47m",
+    "stops": "nonstop",
+    "tail_number": "N211NN",
+    "aircraft_model": "Embraer 175",
+    "aircraft_mode_s": "A1BE72",
+    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
+    "callsign": "ENY3592",
+    "operating_airline": "American Airlines",
+    "operating_airline_iata": "AA",
+    "operating_airline_icao": "AAL",
+    "is_codeshare": false,
+    "is_cargo": false,
+    "flight_cancelled": false,
+    "flight_diverted": false,
+    "dep_delay_min": 15.0,
+    "arr_delay_min": -20.0,
+    "_enrichment": {
+      "source": "aerodatabox",
+      "fetched_at": "2026-11-09T08:03:30+00:00",
+      "match": "AA 3592",
+      "requested": "AA3592"
+    }
+  },
+  {
+    "trip_id": "387804400",
+    "trip_name": null,
+    "trip_location": null,
+    "trip_start": null,
+    "trip_end": null,
+    "air_id": "1413744288",
+    "from": "BIS",
+    "from_city": "Bismarck",
+    "to": "DFW",
+    "to_city": "Dallas",
+    "depart": "2026-11-12T06:42:00-06:00",
+    "arrive": "2026-11-12T09:40:00-06:00",
+    "airline": "American Airlines",
+    "airline_code": "AA",
+    "flight_number": "3675",
+    "aircraft": "E75",
+    "seat": "10A",
+    "service_class": "Economy (G)",
+    "miles": 977.0,
+    "duration": "2h, 58m",
+    "stops": "nonstop",
+    "aircraft_model": "Embraer 175",
+    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
+    "operating_airline": "American Airlines",
+    "operating_airline_iata": "AA",
+    "operating_airline_icao": "AAL",
+    "is_codeshare": false,
+    "is_cargo": false,
+    "flight_cancelled": false,
+    "flight_diverted": false,
+    "_enrichment": {
+      "source": "aerodatabox",
+      "fetched_at": "2026-11-09T08:03:31+00:00",
+      "match": "AA 3675",
+      "requested": "AA3675"
     }
   }
 ]
