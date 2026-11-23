@@ -14285,25 +14285,7 @@
     "aircraft_engine_type": "Turbofan",
     "aircraft_mode_s": "A55218",
     "aircraft_msn": "10711",
-    "aircraft_owner": "BANK OF UTAH TRUSTEE",
-    "aircraft_model": "Airbus A321 NEO",
-    "aircraft_image": "https://farm8.staticflickr.com/7848/47030285312_786e58d560_z.jpg",
-    "callsign": "AAL1241",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 14.0,
-    "arr_delay_min": -38.0,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:11+00:00",
-      "match": "AA 1241",
-      "requested": "AA1241"
-    }
+    "aircraft_owner": "BANK OF UTAH TRUSTEE"
   },
   {
     "trip_id": "373567277",
@@ -14334,25 +14316,7 @@
     "aircraft_engine_type": "Turbofan",
     "aircraft_mode_s": "ACC3B4",
     "aircraft_msn": "6523",
-    "aircraft_owner": "AMERICAN AIRLINES INC",
-    "aircraft_model": "Airbus A321",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/49213406156_87e584dfc7_z.jpg",
-    "callsign": "AAL757",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 12.0,
-    "arr_delay_min": -36.0,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:13+00:00",
-      "match": "AA 757",
-      "requested": "AA757"
-    }
+    "aircraft_owner": "AMERICAN AIRLINES INC"
   },
   {
     "trip_id": "368957082",
@@ -14385,7 +14349,7 @@
     "aircraft_msn": "12262",
     "aircraft_owner": "AMERICAN AIRLINES INC",
     "aircraft_model": "Airbus A321 NEO",
-    "aircraft_image": "https://farm8.staticflickr.com/7848/47030285312_786e58d560_z.jpg",
+    "aircraft_image": "https://farm66.staticflickr.com/65535/54110203648_c57c008210_z.jpg",
     "callsign": "AAL1496",
     "operating_airline": "American Airlines",
     "operating_airline_iata": "AA",
@@ -14399,7 +14363,7 @@
     "terminal_arr": "4",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:15+00:00",
+      "fetched_at": "2026-11-23T08:02:02+00:00",
       "match": "AA 1496",
       "requested": "AA1496"
     }
@@ -14435,7 +14399,7 @@
     "aircraft_msn": "10811",
     "aircraft_owner": "AMERICAN AIRLINES INC",
     "aircraft_model": "Airbus A321 NEO",
-    "aircraft_image": "https://farm8.staticflickr.com/7848/47030285312_786e58d560_z.jpg",
+    "aircraft_image": "https://farm66.staticflickr.com/65535/54110203648_c57c008210_z.jpg",
     "callsign": "AAL2849",
     "operating_airline": "American Airlines",
     "operating_airline_iata": "AA",
@@ -14449,7 +14413,7 @@
     "terminal_dep": "4",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:17+00:00",
+      "fetched_at": "2026-11-23T08:02:04+00:00",
       "match": "AA 2849",
       "requested": "AA2849"
     }
@@ -14487,7 +14451,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:18+00:00",
+      "fetched_at": "2026-11-23T08:02:05+00:00",
       "match": "AA 3839",
       "requested": "AA3839"
     }
@@ -14525,7 +14489,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:20+00:00",
+      "fetched_at": "2026-11-23T08:02:07+00:00",
       "match": "AA 3839",
       "requested": "AA3839"
     }
@@ -14563,7 +14527,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:22+00:00",
+      "fetched_at": "2026-11-23T08:02:08+00:00",
       "match": "AA 3675",
       "requested": "AA3675"
     }
@@ -14612,7 +14576,7 @@
     "terminal_arr": "B",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:24+00:00",
+      "fetched_at": "2026-11-23T08:02:10+00:00",
       "match": "AA 2850",
       "requested": "AA2850"
     }
@@ -14662,7 +14626,7 @@
     "terminal_arr": "B",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:25+00:00",
+      "fetched_at": "2026-11-23T08:02:11+00:00",
       "match": "AA 1148",
       "requested": "AA1148"
     }
@@ -14711,7 +14675,7 @@
     "terminal_arr": "2",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:27+00:00",
+      "fetched_at": "2026-11-23T08:02:13+00:00",
       "match": "AA 2029",
       "requested": "AA2029"
     }
@@ -14758,7 +14722,7 @@
     "dep_delay_min": 0.0,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:29+00:00",
+      "fetched_at": "2026-11-23T08:02:14+00:00",
       "match": "AA 2414",
       "requested": "AA2414"
     }
@@ -14796,7 +14760,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:31+00:00",
+      "fetched_at": "2026-11-23T08:02:16+00:00",
       "match": "AA 3535",
       "requested": "AA3535"
     }
@@ -14822,22 +14786,7 @@
     "service_class": "Economy (N)",
     "miles": 835.0,
     "duration": "2h, 30m",
-    "stops": "nonstop",
-    "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:32+00:00",
-      "match": "AA 3535",
-      "requested": "AA3535"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "378197019",
@@ -14860,29 +14809,7 @@
     "service_class": "Economy (H)",
     "miles": 5209.0,
     "duration": "9h, 50m",
-    "stops": "nonstop",
-    "tail_number": "OH-LWL",
-    "aircraft_model": "Airbus A350",
-    "aircraft_mode_s": "461F53",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/48470327087_e64fa4d5c7_z.jpg",
-    "callsign": "FIN20",
-    "operating_airline": "Finnair",
-    "operating_airline_iata": "AY",
-    "operating_airline_icao": "FIN",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 59.0,
-    "arr_delay_min": 6.0,
-    "terminal_dep": "D",
-    "gate_arr": "44",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:34+00:00",
-      "match": "AY 20",
-      "requested": "AA9018"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "378197019",
@@ -14905,31 +14832,7 @@
     "service_class": "Economy (H)",
     "miles": 554.0,
     "duration": "1h, 40m",
-    "stops": "nonstop",
-    "tail_number": "OY-JZT",
-    "aircraft_model": "Boeing 737-800",
-    "aircraft_mode_s": "45AB54",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/53932968987_bb4677484d_z.jpg",
-    "callsign": "FIN7LT",
-    "operating_airline": "Finnair",
-    "operating_airline_iata": "AY",
-    "operating_airline_icao": "FIN",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 1.0,
-    "arr_delay_min": -6.0,
-    "terminal_dep": "2",
-    "gate_dep": "31D",
-    "terminal_arr": "3",
-    "gate_arr": "A27A",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:36+00:00",
-      "match": "AY 955",
-      "requested": "AY955"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "378197019",
@@ -14952,30 +14855,7 @@
     "service_class": "Economy (K)",
     "miles": 607.0,
     "duration": "2h, 15m",
-    "stops": "nonstop",
-    "tail_number": "G-TTNX",
-    "aircraft_model": "Airbus A320 NEO",
-    "aircraft_mode_s": "4080E1",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/52071470677_58328025f6_z.jpg",
-    "callsign": "BAW819K",
-    "operating_airline": "British Airways",
-    "operating_airline_iata": "BA",
-    "operating_airline_icao": "BAW",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": -10.0,
-    "arr_delay_min": -25.0,
-    "terminal_dep": "2",
-    "gate_dep": "C36",
-    "terminal_arr": "5",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:37+00:00",
-      "match": "BA 819",
-      "requested": "AA6762"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "378197019",
@@ -14998,28 +14878,7 @@
     "service_class": "Economy (K)",
     "miles": 3980.0,
     "duration": "9h, 00m",
-    "stops": "nonstop",
-    "tail_number": "N768AA",
-    "aircraft_model": "Boeing 777-200",
-    "aircraft_mode_s": "AA5F41",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/54028780792_3090fb3211_z.jpg",
-    "callsign": "AAL731",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 17.0,
-    "arr_delay_min": 9.0,
-    "terminal_dep": "3",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:39+00:00",
-      "match": "AA 731",
-      "requested": "AA731"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "378197019",
@@ -15042,27 +14901,7 @@
     "service_class": "Economy (K)",
     "miles": 213.0,
     "duration": "1h, 18m",
-    "stops": "nonstop",
-    "tail_number": "N597NN",
-    "aircraft_model": "Canadair CRJ 900",
-    "aircraft_mode_s": "A7B8A1",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/54029910088_c589758fc3_z.jpg",
-    "callsign": "JIA5343",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 88.0,
-    "arr_delay_min": 56.0,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:42+00:00",
-      "match": "AA 5343",
-      "requested": "AA5343"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "378197019",
@@ -15085,27 +14924,7 @@
     "service_class": "Economy (Y)",
     "miles": 922.0,
     "duration": "3h, 02m",
-    "stops": "nonstop",
-    "tail_number": "N103US",
-    "aircraft_model": "Airbus A320",
-    "aircraft_mode_s": "A011AC",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/52480148573_68c4e697e3_z.jpg",
-    "callsign": "AAL753",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 101.0,
-    "arr_delay_min": 77.0,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:43+00:00",
-      "match": "AA 753",
-      "requested": "AA753"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "379335866",
@@ -15128,22 +14947,7 @@
     "service_class": "Economy (S)",
     "miles": 977.0,
     "duration": "2h, 47m",
-    "stops": "nonstop",
-    "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:45+00:00",
-      "match": "AA 3380",
-      "requested": "AA3380"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "379335866",
@@ -15166,22 +14970,7 @@
     "service_class": "Economy (S)",
     "miles": 977.0,
     "duration": "2h, 45m",
-    "stops": "nonstop",
-    "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:47+00:00",
-      "match": "AA 3469",
-      "requested": "AA3469"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "380150726",
@@ -15204,22 +14993,7 @@
     "service_class": "Economy (G)",
     "miles": 835.0,
     "duration": "2h, 27m",
-    "stops": "nonstop",
-    "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:48+00:00",
-      "match": "AA 3567",
-      "requested": "AA3567"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "380150726",
@@ -15242,22 +15016,7 @@
     "service_class": "Economy (N)",
     "miles": 977.0,
     "duration": "2h, 45m",
-    "stops": "nonstop",
-    "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:50+00:00",
-      "match": "AA 3469",
-      "requested": "AA3469"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "380150726",
@@ -15280,22 +15039,7 @@
     "service_class": "Economy (N)",
     "miles": 977.0,
     "duration": "2h, 45m",
-    "stops": "nonstop",
-    "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:51+00:00",
-      "match": "AA 3469",
-      "requested": "AA3469"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "380772343",
@@ -15318,22 +15062,7 @@
     "service_class": "Economy (S)",
     "miles": 977.0,
     "duration": "2h, 47m",
-    "stops": "nonstop",
-    "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:52+00:00",
-      "match": "AA 3469",
-      "requested": "AA3469"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "380772343",
@@ -15356,22 +15085,7 @@
     "service_class": "Economy (S)",
     "miles": 977.0,
     "duration": "2h, 49m",
-    "stops": "nonstop",
-    "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:54+00:00",
-      "match": "AA 3371",
-      "requested": "AA3371"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "381482855",
@@ -15394,22 +15108,7 @@
     "service_class": "Economy (S)",
     "miles": 977.0,
     "duration": "2h, 50m",
-    "stops": "nonstop",
-    "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:56+00:00",
-      "match": "AA 3433",
-      "requested": "AA3433"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "377557814",
@@ -15432,28 +15131,7 @@
     "service_class": "Coach",
     "miles": 330.0,
     "duration": "1h, 41m",
-    "stops": "nonstop",
-    "tail_number": "N668AW",
-    "aircraft_model": "Airbus A320",
-    "aircraft_mode_s": "A8D206",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/52480148573_68c4e697e3_z.jpg",
-    "callsign": "AAL1581",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 31.0,
-    "arr_delay_min": -15.0,
-    "terminal_dep": "2",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:08:57+00:00",
-      "match": "AA 1581",
-      "requested": "AA1581"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "377557814",
@@ -15476,27 +15154,7 @@
     "service_class": "Coach",
     "miles": 1319.0,
     "duration": "3h, 53m",
-    "stops": "nonstop",
-    "tail_number": "N561NN",
-    "aircraft_model": "Canadair CRJ 900",
-    "aircraft_mode_s": "A72BDA",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/48069479627_08607e3a43_z.jpg",
-    "callsign": "JIA5579",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 34.0,
-    "arr_delay_min": -7.0,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:00+00:00",
-      "match": "AA 5579",
-      "requested": "AA5579"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "377557814",
@@ -15519,28 +15177,7 @@
     "service_class": "Economy / Coach (Q)",
     "miles": 384.0,
     "duration": "1h, 30m",
-    "stops": "nonstop",
-    "tail_number": "N274SY",
-    "aircraft_model": "Embraer 175",
-    "aircraft_mode_s": "A2B6FF",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/50802490003_0b6e7d4ddb_z.jpg",
-    "callsign": "SKW3935",
-    "operating_airline": "Delta Air Lines",
-    "operating_airline_iata": "DL",
-    "operating_airline_icao": "DAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 14.0,
-    "arr_delay_min": -19.0,
-    "terminal_dep": "1",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:02+00:00",
-      "match": "DL 3935",
-      "requested": "DL3935"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "377557814",
@@ -15563,29 +15200,7 @@
     "service_class": "Economy / Coach (Q)",
     "miles": 928.0,
     "duration": "2h, 28m",
-    "stops": "nonstop",
-    "tail_number": "N334NB",
-    "aircraft_model": "Airbus A319",
-    "aircraft_mode_s": "A3A5D9",
-    "aircraft_image": "https://farm8.staticflickr.com/7882/40035393043_c3c091484d_z.jpg",
-    "callsign": "DAL2961",
-    "operating_airline": "Delta Air Lines",
-    "operating_airline_iata": "DL",
-    "operating_airline_icao": "DAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 18.0,
-    "arr_delay_min": 41.0,
-    "terminal_dep": "1",
-    "terminal_arr": "2",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:04+00:00",
-      "match": "DL 2961",
-      "requested": "DL2961"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "383389187",
@@ -15608,22 +15223,7 @@
     "service_class": "Business (C)",
     "miles": 977.0,
     "duration": "2h, 43m",
-    "stops": "nonstop",
-    "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:06+00:00",
-      "match": "AA 3433",
-      "requested": "AA3433"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "384963816",
@@ -15646,28 +15246,7 @@
     "service_class": "Economy (S)",
     "miles": 1189.0,
     "duration": "2h, 59m",
-    "stops": "nonstop",
-    "tail_number": "N337PJ",
-    "aircraft_model": "Boeing 737-800",
-    "aircraft_mode_s": "A3B11E",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/54590574400_18633f4d7f_z.jpg",
-    "callsign": "AAL1618",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 6.0,
-    "arr_delay_min": -11.0,
-    "terminal_arr": "2",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:08+00:00",
-      "match": "AA 1618",
-      "requested": "AA1618"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "384963816",
@@ -15690,23 +15269,7 @@
     "service_class": "Economy (V)",
     "miles": 1189.0,
     "duration": "3h, 22m",
-    "stops": "nonstop",
-    "aircraft_model": "Airbus A320",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/52480148573_68c4e697e3_z.jpg",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "terminal_dep": "2",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:09+00:00",
-      "match": "AA 1158",
-      "requested": "AA1158"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "386234313",
@@ -15729,27 +15292,7 @@
     "service_class": "Economy (N)",
     "miles": 977.0,
     "duration": "2h, 42m",
-    "stops": "nonstop",
-    "tail_number": "N317TB",
-    "aircraft_model": "Embraer 175",
-    "aircraft_mode_s": "A3627D",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "callsign": "ENY3343",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 11.0,
-    "arr_delay_min": -10.0,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:11+00:00",
-      "match": "AA 3343",
-      "requested": "AA3343"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "386234313",
@@ -15772,27 +15315,7 @@
     "service_class": "Economy (N)",
     "miles": 977.0,
     "duration": "2h, 44m",
-    "stops": "nonstop",
-    "tail_number": "N284JN",
-    "aircraft_model": "Embraer 175",
-    "aircraft_mode_s": "A2DDAC",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "callsign": "ENY3839",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 13.0,
-    "arr_delay_min": -18.0,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:13+00:00",
-      "match": "AA 3839",
-      "requested": "AA3839"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "386671709",
@@ -15815,28 +15338,7 @@
     "service_class": "Choice",
     "miles": 461.0,
     "duration": "1h, 30m",
-    "stops": "nonstop",
-    "tail_number": "N8575Z",
-    "aircraft_model": "Boeing 737-800",
-    "aircraft_mode_s": "ABC478",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/51996206139_4e5f179986_z.jpg",
-    "callsign": "SWA3975",
-    "operating_airline": "Southwest Airlines",
-    "operating_airline_iata": "WN",
-    "operating_airline_icao": "SWA",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 9.0,
-    "arr_delay_min": -6.0,
-    "terminal_dep": "1",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:14+00:00",
-      "match": "WN 3975",
-      "requested": "WN3975"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "386671709",
@@ -15859,28 +15361,7 @@
     "service_class": "Choice",
     "miles": 461.0,
     "duration": "1h, 35m",
-    "stops": "nonstop",
-    "tail_number": "N8846Q",
-    "aircraft_model": "Boeing 737 MAX 8",
-    "aircraft_mode_s": "AC2FEA",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/51765629989_b84a0841f2_z.jpg",
-    "callsign": "SWA2617",
-    "operating_airline": "Southwest Airlines",
-    "operating_airline_iata": "WN",
-    "operating_airline_icao": "SWA",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 31.0,
-    "arr_delay_min": 41.0,
-    "terminal_arr": "1",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:16+00:00",
-      "match": "WN 2617",
-      "requested": "WN2617"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "387215295",
@@ -15903,27 +15384,7 @@
     "service_class": "Economy (S)",
     "miles": 977.0,
     "duration": "2h, 55m",
-    "stops": "nonstop",
-    "tail_number": "N252NN",
-    "aircraft_model": "Embraer 175",
-    "aircraft_mode_s": "A26025",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "callsign": "ENY3360",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 19.0,
-    "arr_delay_min": -21.0,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:18+00:00",
-      "match": "AA 3360",
-      "requested": "AA3360"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "387215295",
@@ -15946,27 +15407,7 @@
     "service_class": "Economy (K)",
     "miles": 977.0,
     "duration": "2h, 49m",
-    "stops": "nonstop",
-    "tail_number": "N215NN",
-    "aircraft_model": "Embraer 175",
-    "aircraft_mode_s": "A1CD4E",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "callsign": "ENY3652",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 118.0,
-    "arr_delay_min": 98.0,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:20+00:00",
-      "match": "AA 3652",
-      "requested": "AA3652"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "387640774",
@@ -15989,27 +15430,7 @@
     "service_class": "Economy (N)",
     "miles": 977.0,
     "duration": "2h, 51m",
-    "stops": "nonstop",
-    "tail_number": "N240NN",
-    "aircraft_model": "Embraer 175",
-    "aircraft_mode_s": "A23138",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "callsign": "ENY3343",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 13.0,
-    "arr_delay_min": -21.0,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:22+00:00",
-      "match": "AA 3343",
-      "requested": "AA3343"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "387640774",
@@ -16032,27 +15453,7 @@
     "service_class": "Economy (N)",
     "miles": 977.0,
     "duration": "2h, 49m",
-    "stops": "nonstop",
-    "tail_number": "N352KR",
-    "aircraft_model": "Embraer 175",
-    "aircraft_mode_s": "A3ED2C",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "callsign": "ENY3652",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 4.0,
-    "arr_delay_min": -14.0,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:23+00:00",
-      "match": "AA 3652",
-      "requested": "AA3652"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "387804405",
@@ -16075,28 +15476,7 @@
     "service_class": "Economy (G)",
     "miles": 1189.0,
     "duration": "2h, 58m",
-    "stops": "nonstop",
-    "tail_number": "N909NN",
-    "aircraft_model": "Boeing 737-800",
-    "aircraft_mode_s": "AC91D4",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/54590574400_18633f4d7f_z.jpg",
-    "callsign": "AAL1434",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 3.0,
-    "arr_delay_min": -15.0,
-    "terminal_arr": "2",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:25+00:00",
-      "match": "AA 1434",
-      "requested": "AA1434"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "387804405",
@@ -16119,28 +15499,7 @@
     "service_class": "Economy (V)",
     "miles": 1189.0,
     "duration": "3h, 34m",
-    "stops": "nonstop",
-    "tail_number": "N812NN",
-    "aircraft_model": "Boeing 737-800",
-    "aircraft_mode_s": "AB1203",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/54590574400_18633f4d7f_z.jpg",
-    "callsign": "AAL1623",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 12.0,
-    "arr_delay_min": -24.0,
-    "terminal_dep": "2",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:27+00:00",
-      "match": "AA 1623",
-      "requested": "AA1623"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "387804400",
@@ -16163,27 +15522,7 @@
     "service_class": "Economy (S)",
     "miles": 977.0,
     "duration": "2h, 47m",
-    "stops": "nonstop",
-    "tail_number": "N211NN",
-    "aircraft_model": "Embraer 175",
-    "aircraft_mode_s": "A1BE72",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "callsign": "ENY3592",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 15.0,
-    "arr_delay_min": -20.0,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:28+00:00",
-      "match": "AA 3592",
-      "requested": "AA3592"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "387804400",
@@ -16206,28 +15545,7 @@
     "service_class": "Delta Comfort Classic (S)",
     "miles": 384.0,
     "duration": "1h, 30m",
-    "stops": "nonstop",
-    "tail_number": "N607CZ",
-    "aircraft_model": "Embraer 175",
-    "aircraft_mode_s": "A7E18A",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/50802490003_0b6e7d4ddb_z.jpg",
-    "callsign": "SKW3914",
-    "operating_airline": "Delta Air Lines",
-    "operating_airline_iata": "DL",
-    "operating_airline_icao": "DAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 4.0,
-    "arr_delay_min": -21.0,
-    "terminal_arr": "1",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:30+00:00",
-      "match": "DL 3914",
-      "requested": "DL3914"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "387804400",
@@ -16250,28 +15568,7 @@
     "service_class": "Delta Comfort Classic (S)",
     "miles": 905.0,
     "duration": "2h, 38m",
-    "stops": "nonstop",
-    "tail_number": "N607CZ",
-    "aircraft_model": "Embraer 175",
-    "aircraft_mode_s": "A7E18A",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/50802490003_0b6e7d4ddb_z.jpg",
-    "callsign": "SKW3699",
-    "operating_airline": "Delta Air Lines",
-    "operating_airline_iata": "DL",
-    "operating_airline_icao": "DAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 11.0,
-    "arr_delay_min": -15.0,
-    "terminal_dep": "1",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:32+00:00",
-      "match": "DL 3699",
-      "requested": "DL3699"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "388391743",
@@ -16294,26 +15591,98 @@
     "service_class": "Economy (S)",
     "miles": 1154.0,
     "duration": "3h, 39m",
-    "stops": "nonstop",
-    "tail_number": "N935AN",
-    "aircraft_model": "Boeing 737-800",
-    "aircraft_mode_s": "ACF849",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/54590574400_18633f4d7f_z.jpg",
-    "callsign": "AAL1915",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 20.0,
-    "arr_delay_min": -3.0,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-16T08:09:34+00:00",
-      "match": "AA 1915",
-      "requested": "AA1915"
-    }
+    "stops": "nonstop"
+  },
+  {
+    "trip_id": "388437572",
+    "trip_name": "Bismarck, ND, November 2026",
+    "trip_location": "Bismarck, ND",
+    "trip_start": "2026-11-16",
+    "trip_end": "2026-11-20",
+    "air_id": "1416018178",
+    "from": "DFW",
+    "from_city": "Dallas",
+    "to": "BIS",
+    "to_city": "Bismarck",
+    "depart": "2026-11-16T18:59:00-06:00",
+    "arrive": "2026-11-16T21:46:00-06:00",
+    "airline": "American Airlines",
+    "airline_code": "AA",
+    "flight_number": "3592",
+    "aircraft": "E75",
+    "seat": "9F",
+    "service_class": "Economy (S)",
+    "miles": 977.0,
+    "duration": "2h, 47m",
+    "stops": "nonstop"
+  },
+  {
+    "trip_id": "388437572",
+    "trip_name": "Bismarck, ND, November 2026",
+    "trip_location": "Bismarck, ND",
+    "trip_start": "2026-11-16",
+    "trip_end": "2026-11-20",
+    "air_id": "1416018178",
+    "from": "BIS",
+    "from_city": "Bismarck",
+    "to": "DFW",
+    "to_city": "Dallas",
+    "depart": "2026-11-20T14:12:00-06:00",
+    "arrive": "2026-11-20T17:07:00-06:00",
+    "airline": "American Airlines",
+    "airline_code": "AA",
+    "flight_number": "3839",
+    "aircraft": "E75",
+    "seat": "10A",
+    "service_class": "Economy (S)",
+    "miles": 977.0,
+    "duration": "2h, 55m",
+    "stops": "nonstop"
+  },
+  {
+    "trip_id": "386550929",
+    "trip_name": null,
+    "trip_location": null,
+    "trip_start": null,
+    "trip_end": null,
+    "air_id": "1409120121",
+    "from": "DFW",
+    "from_city": "Dallas",
+    "to": "SEA",
+    "to_city": "Seattle",
+    "depart": "2026-11-21T12:17:00-06:00",
+    "arrive": "2026-11-21T14:51:00-08:00",
+    "airline": "American Airlines",
+    "airline_code": "AA",
+    "flight_number": "757",
+    "aircraft": "321",
+    "seat": "18D",
+    "service_class": "Economy (Q)",
+    "miles": 1657.0,
+    "duration": "4h, 34m",
+    "stops": "nonstop"
+  },
+  {
+    "trip_id": "386550929",
+    "trip_name": null,
+    "trip_location": null,
+    "trip_start": null,
+    "trip_end": null,
+    "air_id": "1409120121",
+    "from": "SEA",
+    "from_city": "Seattle",
+    "to": "DFW",
+    "to_city": "Dallas",
+    "depart": "2026-11-27T10:27:00-08:00",
+    "arrive": "2026-11-27T16:30:00-06:00",
+    "airline": "American Airlines",
+    "airline_code": "AA",
+    "flight_number": "707",
+    "aircraft": "321",
+    "seat": "10E",
+    "service_class": "Economy (N)",
+    "miles": 1657.0,
+    "duration": "4h, 03m",
+    "stops": "nonstop"
   }
 ]
