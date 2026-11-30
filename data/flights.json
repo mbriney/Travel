@@ -14347,26 +14347,7 @@
     "aircraft_engine_type": "Turbofan",
     "aircraft_mode_s": "A5C4DE",
     "aircraft_msn": "12262",
-    "aircraft_owner": "AMERICAN AIRLINES INC",
-    "aircraft_model": "Airbus A321 NEO",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/54110203648_c57c008210_z.jpg",
-    "callsign": "AAL1496",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 14.0,
-    "arr_delay_min": -25.0,
-    "terminal_arr": "4",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-23T08:02:02+00:00",
-      "match": "AA 1496",
-      "requested": "AA1496"
-    }
+    "aircraft_owner": "AMERICAN AIRLINES INC"
   },
   {
     "trip_id": "368957082",
@@ -14397,26 +14378,7 @@
     "aircraft_engine_type": "Turbofan",
     "aircraft_mode_s": "A57D42",
     "aircraft_msn": "10811",
-    "aircraft_owner": "AMERICAN AIRLINES INC",
-    "aircraft_model": "Airbus A321 NEO",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/54110203648_c57c008210_z.jpg",
-    "callsign": "AAL2849",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 223.0,
-    "arr_delay_min": 200.0,
-    "terminal_dep": "4",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-23T08:02:04+00:00",
-      "match": "AA 2849",
-      "requested": "AA2849"
-    }
+    "aircraft_owner": "AMERICAN AIRLINES INC"
   },
   {
     "trip_id": "375162801",
@@ -14451,7 +14413,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-23T08:02:05+00:00",
+      "fetched_at": "2026-11-30T08:01:59+00:00",
       "match": "AA 3839",
       "requested": "AA3839"
     }
@@ -14489,7 +14451,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-23T08:02:07+00:00",
+      "fetched_at": "2026-11-30T08:02:00+00:00",
       "match": "AA 3839",
       "requested": "AA3839"
     }
@@ -14527,7 +14489,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-11-23T08:02:08+00:00",
+      "fetched_at": "2026-11-30T08:02:02+00:00",
       "match": "AA 3675",
       "requested": "AA3675"
     }
@@ -14560,26 +14522,7 @@
     "aircraft_engine_type": "Turbofan",
     "aircraft_mode_s": "AAFD17",
     "aircraft_msn": "31077",
-    "aircraft_owner": "AMERICAN AIRLINES INC",
-    "aircraft_model": "Boeing 737-800",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/54590574400_18633f4d7f_z.jpg",
-    "callsign": "AAL2850",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 11.0,
-    "arr_delay_min": -18.0,
-    "terminal_arr": "B",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-23T08:02:10+00:00",
-      "match": "AA 2850",
-      "requested": "AA2850"
-    }
+    "aircraft_owner": "AMERICAN AIRLINES INC"
   },
   {
     "trip_id": "375345860",
@@ -14610,26 +14553,7 @@
     "aircraft_engine_type": "Turbofan",
     "aircraft_mode_s": "AD83B2",
     "aircraft_msn": "30096",
-    "aircraft_owner": "AMERICAN AIRLINES INC",
-    "aircraft_model": "Boeing 737-800",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/54590574400_18633f4d7f_z.jpg",
-    "callsign": "AAL1148",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 19.0,
-    "arr_delay_min": 6.0,
-    "terminal_arr": "B",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-23T08:02:11+00:00",
-      "match": "AA 1148",
-      "requested": "AA1148"
-    }
+    "aircraft_owner": "AMERICAN AIRLINES INC"
   },
   {
     "trip_id": "376920246",
@@ -14660,25 +14584,7 @@
     "aircraft_engine_type": "Turbofan",
     "aircraft_mode_s": "ADD667",
     "aircraft_msn": "30920",
-    "aircraft_owner": "AMERICAN AIRLINES INC",
-    "aircraft_model": "Boeing 737-800",
-    "callsign": "AAL2029",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 0.0,
-    "arr_delay_min": 0.0,
-    "terminal_arr": "2",
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-23T08:02:13+00:00",
-      "match": "AA 2029",
-      "requested": "AA2029"
-    }
+    "aircraft_owner": "AMERICAN AIRLINES INC"
   },
   {
     "trip_id": "376920246",
@@ -14709,23 +14615,7 @@
     "aircraft_engine_type": "Turbofan",
     "aircraft_mode_s": "AC7E09",
     "aircraft_msn": "7613",
-    "aircraft_owner": "BANK OF UTAH TRUSTEE",
-    "aircraft_model": "Airbus A321",
-    "callsign": "AAL2414",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 0.0,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-23T08:02:14+00:00",
-      "match": "AA 2414",
-      "requested": "AA2414"
-    }
+    "aircraft_owner": "BANK OF UTAH TRUSTEE"
   },
   {
     "trip_id": "376997051",
@@ -14748,22 +14638,7 @@
     "service_class": "Economy (G)",
     "miles": 835.0,
     "duration": "2h, 30m",
-    "stops": "nonstop",
-    "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-11-23T08:02:16+00:00",
-      "match": "AA 3535",
-      "requested": "AA3535"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "376997051",
@@ -15641,10 +15516,10 @@
   },
   {
     "trip_id": "386550929",
-    "trip_name": null,
-    "trip_location": null,
-    "trip_start": null,
-    "trip_end": null,
+    "trip_name": "Olympic National Park",
+    "trip_location": "Seattle, WA",
+    "trip_start": "2026-11-21",
+    "trip_end": "2026-11-27",
     "air_id": "1409120121",
     "from": "DFW",
     "from_city": "Dallas",
@@ -15664,10 +15539,10 @@
   },
   {
     "trip_id": "386550929",
-    "trip_name": null,
-    "trip_location": null,
-    "trip_start": null,
-    "trip_end": null,
+    "trip_name": "Olympic National Park",
+    "trip_location": "Seattle, WA",
+    "trip_start": "2026-11-21",
+    "trip_end": "2026-11-27",
     "air_id": "1409120121",
     "from": "SEA",
     "from_city": "Seattle",
