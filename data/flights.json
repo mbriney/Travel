@@ -14403,7 +14403,7 @@
     "duration": "2h, 44m",
     "stops": "nonstop",
     "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
+    "aircraft_image": "https://farm5.staticflickr.com/4339/36984107156_daa1452959_z.jpg",
     "operating_airline": "American Airlines",
     "operating_airline_iata": "AA",
     "operating_airline_icao": "AAL",
@@ -14413,7 +14413,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-12-21T08:02:00+00:00",
+      "fetched_at": "2026-12-28T08:01:57+00:00",
       "match": "AA 3839",
       "requested": "AA3839"
     }
@@ -14441,7 +14441,7 @@
     "duration": "2h, 44m",
     "stops": "nonstop",
     "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
+    "aircraft_image": "https://farm5.staticflickr.com/4339/36984107156_daa1452959_z.jpg",
     "operating_airline": "American Airlines",
     "operating_airline_iata": "AA",
     "operating_airline_icao": "AAL",
@@ -14451,7 +14451,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-12-21T08:02:01+00:00",
+      "fetched_at": "2026-12-28T08:01:58+00:00",
       "match": "AA 3839",
       "requested": "AA3839"
     }
@@ -14479,7 +14479,7 @@
     "duration": "3h, 07m",
     "stops": "nonstop",
     "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
+    "aircraft_image": "https://farm5.staticflickr.com/4339/36984107156_daa1452959_z.jpg",
     "operating_airline": "American Airlines",
     "operating_airline_iata": "AA",
     "operating_airline_icao": "AAL",
@@ -14489,7 +14489,7 @@
     "flight_diverted": false,
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-12-21T08:02:03+00:00",
+      "fetched_at": "2026-12-28T08:02:00+00:00",
       "match": "AA 3675",
       "requested": "AA3675"
     }
@@ -14524,7 +14524,7 @@
     "aircraft_msn": "31077",
     "aircraft_owner": "AMERICAN AIRLINES INC",
     "aircraft_model": "Boeing 737-800",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/49993837493_8820597877_z.jpg",
+    "aircraft_image": "https://farm66.staticflickr.com/65535/54590574400_18633f4d7f_z.jpg",
     "callsign": "AAL2850",
     "operating_airline": "American Airlines",
     "operating_airline_iata": "AA",
@@ -14538,7 +14538,7 @@
     "terminal_arr": "B",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-12-21T08:02:05+00:00",
+      "fetched_at": "2026-12-28T08:02:01+00:00",
       "match": "AA 2850",
       "requested": "AA2850"
     }
@@ -14574,7 +14574,7 @@
     "aircraft_msn": "30096",
     "aircraft_owner": "AMERICAN AIRLINES INC",
     "aircraft_model": "Boeing 737-800",
-    "aircraft_image": "https://farm66.staticflickr.com/65535/49993837493_8820597877_z.jpg",
+    "aircraft_image": "https://farm66.staticflickr.com/65535/54590574400_18633f4d7f_z.jpg",
     "callsign": "AAL1148",
     "operating_airline": "American Airlines",
     "operating_airline_iata": "AA",
@@ -14588,7 +14588,7 @@
     "terminal_arr": "B",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-12-21T08:02:06+00:00",
+      "fetched_at": "2026-12-28T08:02:02+00:00",
       "match": "AA 1148",
       "requested": "AA1148"
     }
@@ -14637,7 +14637,7 @@
     "terminal_arr": "2",
     "_enrichment": {
       "source": "aerodatabox",
-      "fetched_at": "2026-12-21T08:02:08+00:00",
+      "fetched_at": "2026-12-28T08:02:04+00:00",
       "match": "AA 2029",
       "requested": "AA2029"
     }
@@ -14671,23 +14671,7 @@
     "aircraft_engine_type": "Turbofan",
     "aircraft_mode_s": "AC7E09",
     "aircraft_msn": "7613",
-    "aircraft_owner": "BANK OF UTAH TRUSTEE",
-    "aircraft_model": "Airbus A321",
-    "callsign": "AAL2414",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "dep_delay_min": 0.0,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-12-21T08:02:10+00:00",
-      "match": "AA 2414",
-      "requested": "AA2414"
-    }
+    "aircraft_owner": "BANK OF UTAH TRUSTEE"
   },
   {
     "trip_id": "376997051",
@@ -14710,22 +14694,7 @@
     "service_class": "Economy (G)",
     "miles": 835.0,
     "duration": "2h, 30m",
-    "stops": "nonstop",
-    "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-12-21T08:02:11+00:00",
-      "match": "AA 3535",
-      "requested": "AA3535"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "376997051",
@@ -14748,22 +14717,7 @@
     "service_class": "Economy (N)",
     "miles": 835.0,
     "duration": "2h, 30m",
-    "stops": "nonstop",
-    "aircraft_model": "Embraer 175",
-    "aircraft_image": "https://farm1.staticflickr.com/884/41040633642_e0c81164b8_z.jpg",
-    "operating_airline": "American Airlines",
-    "operating_airline_iata": "AA",
-    "operating_airline_icao": "AAL",
-    "is_codeshare": false,
-    "is_cargo": false,
-    "flight_cancelled": false,
-    "flight_diverted": false,
-    "_enrichment": {
-      "source": "aerodatabox",
-      "fetched_at": "2026-12-21T08:02:13+00:00",
-      "match": "AA 3535",
-      "requested": "AA3535"
-    }
+    "stops": "nonstop"
   },
   {
     "trip_id": "378197019",
