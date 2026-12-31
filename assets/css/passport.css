@@ -2507,7 +2507,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .nav-prev { left: 0; }
   .nav-next { right: 0; }
   .hero-row { grid-template-columns: repeat(2, 1fr); }
-  .grid-2col { grid-template-columns: 1fr; }
+  /* minmax(0, 1fr) lets the track shrink below its content's intrinsic width
+     instead of widening the whole view. */
+  .grid-2col { grid-template-columns: minmax(0, 1fr); }
   .extremes-grid { grid-template-columns: 1fr; }
   .us-grid { grid-template-columns: 1fr; }
   .rank-list.two-col { grid-template-columns: 1fr; }
@@ -2520,6 +2522,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 @media (max-width: 720px) {
   .stamps-grid { grid-template-columns: 1fr; }
+  .geo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero-row { grid-template-columns: 1fr 1fr; }
 
   /* ── Single-page passport on phones ─────────────────────────────────────
@@ -2593,6 +2596,24 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .hero { padding: 14px; }
   .modal-body, .modal-side { padding: 18px 16px; }
   .footer { padding: 8px 14px 12px; text-align: center; }
+
+  /* Views scroll vertically only. */
+  .view { overflow-x: hidden; }
+
+  /* Achievements: two summary cells side by side, progress on its own row. */
+  .ach-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .ach-summary-cell { padding: 14px; }
+  .ach-summary-cell:last-child { grid-column: 1 / -1; }
+  .ach-summary-cell .num { font-size: 26px; }
+  .ach-summary-cell .num .den { font-size: 14px; white-space: nowrap; }
+  .ach-grid { grid-template-columns: minmax(0, 1fr); }
+
+  /* Log: fit the table to the screen. Duration is in the tap-through detail. */
+  .log-table th, .log-table td { padding-left: 8px; padding-right: 8px; }
+  .log-table th { letter-spacing: 0.08em; }
+  .log-table th:nth-child(5), .log-table td.duration { display: none; }
+  .log-table td { font-size: 12px; }
+  .log-table td.route { gap: 4px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .bg-stars::after, .cover-shimmer { animation: none; }
